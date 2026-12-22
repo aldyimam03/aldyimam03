@@ -25,6 +25,6 @@ Proyek kantor (DIDX, KSM Insentif) berada di repositori private. Gambaran lengka
 ## Kontak
 
 - Portfolio: https://portfolio-site-theta-gilt.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/aldy-imam-wijaya/
+- LinkedIn: https://www.linkedin.com/in/aldyimamwijaya/
 - Email: aldyimam03@gmail.com
 - Behance: https://behance.net/aldywijaya4
